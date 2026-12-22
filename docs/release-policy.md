@@ -1,14 +1,14 @@
 # Release and version policy
 
-## Current stable release
+## Current online dataset
 
-The current stable public version is **Version 1.0**. The canonical archived copy is deposited on Figshare at [https://doi.org/10.6084/m9.figshare.33869104](https://doi.org/10.6084/m9.figshare.33869104).
+The current online database is **Version 1.2**. The earlier Version 1.0 dataset is archived on Figshare at [https://doi.org/10.6084/m9.figshare.33869104](https://doi.org/10.6084/m9.figshare.33869104).
 
 ## Versioning
 
-Public dataset versions are defined by archived releases on Figshare. Minor corrections, substantive additions, or future schema changes will be documented as new archived dataset versions when appropriate.
+The live online database is currently labelled Version 1.2. Archived releases on Figshare are version-specific and should not be assumed to contain the same records as the live database. Corrections, additions, and schema changes are documented in the changelog.
 
-GitHub is used for documentation, version history, issue tracking, and a repository copy of the public dataset; it does not define the canonical dataset version.
+GitHub is used for documentation, version history, issue tracking, and repository copies of published data. The CSV currently available in this repository is the historical Version 1.0 copy; it is not the current Version 1.2 dataset.
 
 ## Public schema
 
@@ -16,10 +16,10 @@ Stable public versions contain only fields approved for public dissemination. In
 
 ## Archival policy
 
-Each stable public dataset version should be preserved as a frozen archival copy with matching documentation and a stable citation. Figshare serves as the canonical archive for Version 1.0.
+Each stable public dataset version should be preserved as a frozen archival copy with matching documentation and a stable citation. The linked Figshare DOI refers to the historical Version 1.0 archive.
 
 ## Citation
 
-Users should cite the specific archived dataset version used in their analysis. For Version 1.0, cite:
+Users should cite the specific dataset version used in their analysis. For the historical Version 1.0 archive, cite:
 
 **Dong, Y., & Hulcr, J. (2026). *A global database of reported pathogens and parasites associated with bark and ambrosia beetles.* https://doi.org/10.6084/m9.figshare.33869104**
