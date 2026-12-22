@@ -3,7 +3,7 @@
 A global literature-derived database of reported pathogens and parasites associated with bark and ambrosia beetles (Curculionidae: Scolytinae and Platypodinae).
 
 **Current online dataset: Version 1.2**  
-**Previously archived Version 1.0:** [10.6084/m9.figshare.33869104](https://doi.org/10.6084/m9.figshare.33869104)
+**It also can be found at:** [10.6084/m9.figshare.33869104](https://doi.org/10.6084/m9.figshare.33869104)
 
 ## Overview
 
@@ -27,7 +27,7 @@ The project focuses on bark and ambrosia beetles in **Scolytinae and Platypodina
 
 ### Archived Version 1.0 dataset (historical release)
 
-The archived Version 1.0 dataset (which is distinct from the current Version 1.2 online database) is deposited on [**Figshare**](https://doi.org/10.6084/m9.figshare.33869104) and can be accessed through DOI [**10.6084/m9.figshare.33869104**](https://doi.org/10.6084/m9.figshare.33869104).
+The archived Version 1.0 dataset (which is distinct from the current Version 1.2 online database) is deposited on [**GitHub**](https://github.com/dongyiyi/bark-ambrosia-beetle-pathogen-database/tree/main/docs) and current version can also be accessed through DOI [**10.6084/m9.figshare.33869104**](https://doi.org/10.6084/m9.figshare.33869104).
 
 ### Interactive browser
 
@@ -40,7 +40,7 @@ A [**companion Notion site**](https://app.notion.com/p/ydcn/A-global-database-of
 For reproducible analyses, cite and retain the specific dataset version used. The Figshare DOI above identifies the earlier Version 1.0 archive and should not be used as a citation for Version 1.2 data without an accompanying Version 1.2 archive.
 
 ## Dataset
-The `docs/` directory currently includes the historical Version 1.0 CSV. The current Version 1.2 records are available through the linked live database; no Version 1.2 CSV is yet included in this repository.
+The `docs/` directory currently includes the historical Version 1.0 CSV and Version 1.1 CSV. The current Version 1.2 records are available through the linked live database; Version 1.2 CSV is also included in this repository.
 
 ## Citation
 
