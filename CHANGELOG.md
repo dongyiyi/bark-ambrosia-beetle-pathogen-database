@@ -2,9 +2,15 @@
 
 All notable public changes to the Bark and Ambrosia Beetle Pathogen Database will be documented here.
 
-## Future updates
+## Version 1.2 — current online dataset
 
-No additional public changes are currently documented.
+### Updated
+- Expanded scope to bark and ambrosia beetles in Scolytinae and Platypodinae.
+- Updated online database totals: 1,034 literature-derived records (1,030 with named organisms), 285 publications, 114 identified beetle species in 29 genera, and 280 reported candidate pathogen or parasite taxa.
+- Retained four records without organism names; these are excluded from counts of named-organism records.
+- The current online dataset is distinct from the historical Version 1.0 Figshare archive. A Version 1.2 CSV is not yet included in this repository.
+
+
 
 ## Version 1.0 - 2026-09-17
 
