@@ -37,4 +37,4 @@ Associate and symbiont records may be retained when reported in the source liter
 
 ## Release policy
 
-Accepted corrections will be incorporated into subsequent public versions and documented in the changelog. The current stable release is Version 1.0, archived on Figshare at [https://doi.org/10.6084/m9.figshare.33869104](https://doi.org/10.6084/m9.figshare.33869104).
+Accepted corrections will be incorporated into subsequent public versions and documented in the changelog. The current online dataset is Version 1.2. The historical Version 1.0 archive is deposited on Figshare at [https://doi.org/10.6084/m9.figshare.33869104](https://doi.org/10.6084/m9.figshare.33869104).
